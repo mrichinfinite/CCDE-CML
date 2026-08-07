@@ -1,0 +1,1113 @@
+annotations:
+  - border_color: '#03BBF5'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: 80.0
+    y1: -280.0
+    x2: 240.0
+    y2: 40.0
+    z_index: 0
+  - border_color: '#F30606'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -440.0
+    y1: 60.0
+    x2: 80.0
+    y2: 100.0
+    z_index: 2
+  - border_color: '#EBCF05'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -240.0
+    y1: 60.0
+    x2: 80.0
+    y2: 100.0
+    z_index: 3
+  - border_color: '#4EE607'
+    border_style: 2,2
+    color: '#32EE0200'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: -40.0
+    y1: 60.0
+    x2: 80.0
+    y2: 100.0
+    z_index: 4
+  - border_color: '#F55A03'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: 340.0
+    y1: 60.0
+    x2: 60.0
+    y2: 100.0
+    z_index: 5
+  - border_color: '#FA45EB'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: 580.0
+    y1: 60.0
+    x2: 60.0
+    y2: 100.0
+    z_index: 6
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#03BBF5'
+    rotation: 0
+    text_bold: false
+    text_content: Backbone Area
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 40.0
+    y1: -320.0
+    z_index: 7
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#F30606'
+    rotation: 0
+    text_bold: false
+    text_content: |2-
+         Area 1
+      Regular Area
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -480.0
+    y1: 80.0
+    z_index: 8
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#EBCF05'
+    rotation: 0
+    text_bold: false
+    text_content: |2-
+        Area 2
+      Stub Area
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -280.0
+    y1: 80.0
+    z_index: 9
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#4EE607'
+    rotation: 0
+    text_bold: false
+    text_content: |2-
+             Area 3
+      Totally Stubby Area
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: -120.0
+    y1: 80.0
+    z_index: 10
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: ''
+    text_font: monospace
+    text_italic: false
+    text_size: 12
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 320.0
+    y1: 80.0
+    z_index: 11
+  - border_color: '#9645FD'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: 160.0
+    y1: 60.0
+    x2: 80.0
+    y2: 100.0
+    z_index: 12
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#9645FD'
+    rotation: 0
+    text_bold: false
+    text_content: |2-
+            Area 4
+      Totally Stubby Area
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 80.0
+    y1: 80.0
+    z_index: 13
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#F55A03'
+    rotation: 0
+    text_bold: false
+    text_content: |-
+      Area 5
+       NSSA
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 320.0
+    y1: 80.0
+    z_index: 14
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#FA45EB'
+    rotation: 0
+    text_bold: false
+    text_content: |2-
+         Area 6
+      Totally NSSA
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 520.0
+    y1: 80.0
+    z_index: 15
+  - border_color: '#808080FF'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: 480.0
+    y1: 280.0
+    x2: 80.0
+    y2: 40.0
+    z_index: 16
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: BGP ASN 65001
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 440.0
+    y1: 280.0
+    z_index: 17
+  - border_color: '#808080FF'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: 360.0
+    y1: 40.0
+    x2: 80.0
+    y2: 40.0
+    z_index: 18
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: BGP ASN 65005
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 320.0
+    y1: 40.0
+    z_index: 19
+  - border_color: '#808080FF'
+    border_style: 2,2
+    color: '#FFFFFF00'
+    rotation: 0
+    thickness: 1
+    type: ellipse
+    x1: 560.0
+    y1: 40.0
+    x2: 80.0
+    y2: 40.0
+    z_index: 20
+  - border_color: '#00000000'
+    border_style: ''
+    color: '#808080FF'
+    rotation: 0
+    text_bold: false
+    text_content: BGP ASN 65006
+    text_font: monospace
+    text_italic: false
+    text_size: 10
+    text_unit: pt
+    thickness: 1
+    type: text
+    x1: 520.0
+    y1: 40.0
+    z_index: 21
+smart_annotations: []
+nodes:
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n0
+    image_definition: null
+    label: Spoke-1
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: -440
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n1
+    image_definition: null
+    label: Spoke-2
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: -240
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet5
+        mac_address: null
+        slot: 4
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n2
+    image_definition: null
+    label: Spoke-3
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: -40
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet5
+        mac_address: null
+        slot: 4
+        type: physical
+      - id: i6
+        label: GigabitEthernet6
+        mac_address: null
+        slot: 5
+        type: physical
+      - id: i7
+        label: GigabitEthernet7
+        mac_address: null
+        slot: 6
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n3
+    image_definition: null
+    label: Spoke-4
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 160
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet5
+        mac_address: null
+        slot: 4
+        type: physical
+      - id: i6
+        label: GigabitEthernet6
+        mac_address: null
+        slot: 5
+        type: physical
+      - id: i7
+        label: GigabitEthernet7
+        mac_address: null
+        slot: 6
+        type: physical
+      - id: i8
+        label: GigabitEthernet8
+        mac_address: null
+        slot: 7
+        type: physical
+      - id: i9
+        label: GigabitEthernet9
+        mac_address: null
+        slot: 8
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n4
+    image_definition: null
+    label: Spoke-5
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 360
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet5
+        mac_address: null
+        slot: 4
+        type: physical
+      - id: i6
+        label: GigabitEthernet6
+        mac_address: null
+        slot: 5
+        type: physical
+      - id: i7
+        label: GigabitEthernet7
+        mac_address: null
+        slot: 6
+        type: physical
+      - id: i8
+        label: GigabitEthernet8
+        mac_address: null
+        slot: 7
+        type: physical
+      - id: i9
+        label: GigabitEthernet9
+        mac_address: null
+        slot: 8
+        type: physical
+      - id: i10
+        label: GigabitEthernet10
+        mac_address: null
+        slot: 9
+        type: physical
+      - id: i11
+        label: GigabitEthernet11
+        mac_address: null
+        slot: 10
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n5
+    image_definition: null
+    label: Spoke-6
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 560
+    y: 0
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet5
+        mac_address: null
+        slot: 4
+        type: physical
+      - id: i6
+        label: GigabitEthernet6
+        mac_address: null
+        slot: 5
+        type: physical
+      - id: i7
+        label: GigabitEthernet7
+        mac_address: null
+        slot: 6
+        type: physical
+      - id: i8
+        label: GigabitEthernet8
+        mac_address: null
+        slot: 7
+        type: physical
+      - id: i9
+        label: GigabitEthernet9
+        mac_address: null
+        slot: 8
+        type: physical
+      - id: i10
+        label: GigabitEthernet10
+        mac_address: null
+        slot: 9
+        type: physical
+      - id: i11
+        label: GigabitEthernet11
+        mac_address: null
+        slot: 10
+        type: physical
+      - id: i12
+        label: GigabitEthernet12
+        mac_address: null
+        slot: 11
+        type: physical
+      - id: i13
+        label: GigabitEthernet13
+        mac_address: null
+        slot: 12
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n6
+    image_definition: null
+    label: Hub-1
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: -120
+    y: -280
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet5
+        mac_address: null
+        slot: 4
+        type: physical
+      - id: i6
+        label: GigabitEthernet6
+        mac_address: null
+        slot: 5
+        type: physical
+      - id: i7
+        label: GigabitEthernet7
+        mac_address: null
+        slot: 6
+        type: physical
+      - id: i8
+        label: GigabitEthernet8
+        mac_address: null
+        slot: 7
+        type: physical
+      - id: i9
+        label: GigabitEthernet9
+        mac_address: null
+        slot: 8
+        type: physical
+      - id: i10
+        label: GigabitEthernet10
+        mac_address: null
+        slot: 9
+        type: physical
+      - id: i11
+        label: GigabitEthernet11
+        mac_address: null
+        slot: 10
+        type: physical
+      - id: i12
+        label: GigabitEthernet12
+        mac_address: null
+        slot: 11
+        type: physical
+      - id: i13
+        label: GigabitEthernet13
+        mac_address: null
+        slot: 12
+        type: physical
+      - id: i14
+        label: GigabitEthernet14
+        mac_address: null
+        slot: 13
+        type: physical
+      - id: i15
+        label: GigabitEthernet15
+        mac_address: null
+        slot: 14
+        type: physical
+      - id: i16
+        label: GigabitEthernet16
+        mac_address: null
+        slot: 15
+        type: physical
+      - id: i17
+        label: GigabitEthernet17
+        mac_address: null
+        slot: 16
+        type: physical
+      - id: i18
+        label: GigabitEthernet18
+        mac_address: null
+        slot: 17
+        type: physical
+      - id: i19
+        label: GigabitEthernet19
+        mac_address: null
+        slot: 18
+        type: physical
+      - id: i20
+        label: GigabitEthernet20
+        mac_address: null
+        slot: 19
+        type: physical
+      - id: i21
+        label: GigabitEthernet21
+        mac_address: null
+        slot: 20
+        type: physical
+      - id: i22
+        label: GigabitEthernet22
+        mac_address: null
+        slot: 21
+        type: physical
+      - id: i23
+        label: GigabitEthernet23
+        mac_address: null
+        slot: 22
+        type: physical
+      - id: i24
+        label: GigabitEthernet24
+        mac_address: null
+        slot: 23
+        type: physical
+      - id: i25
+        label: GigabitEthernet25
+        mac_address: null
+        slot: 24
+        type: physical
+      - id: i26
+        label: GigabitEthernet26
+        mac_address: null
+        slot: 25
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n7
+    image_definition: null
+    label: Hub-2
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 280
+    y: -280
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+      - id: i5
+        label: GigabitEthernet5
+        mac_address: null
+        slot: 4
+        type: physical
+      - id: i6
+        label: GigabitEthernet6
+        mac_address: null
+        slot: 5
+        type: physical
+      - id: i7
+        label: GigabitEthernet7
+        mac_address: null
+        slot: 6
+        type: physical
+      - id: i8
+        label: GigabitEthernet8
+        mac_address: null
+        slot: 7
+        type: physical
+      - id: i9
+        label: GigabitEthernet9
+        mac_address: null
+        slot: 8
+        type: physical
+      - id: i10
+        label: GigabitEthernet10
+        mac_address: null
+        slot: 9
+        type: physical
+      - id: i11
+        label: GigabitEthernet11
+        mac_address: null
+        slot: 10
+        type: physical
+      - id: i12
+        label: GigabitEthernet12
+        mac_address: null
+        slot: 11
+        type: physical
+      - id: i13
+        label: GigabitEthernet13
+        mac_address: null
+        slot: 12
+        type: physical
+      - id: i14
+        label: GigabitEthernet14
+        mac_address: null
+        slot: 13
+        type: physical
+      - id: i15
+        label: GigabitEthernet15
+        mac_address: null
+        slot: 14
+        type: physical
+      - id: i16
+        label: GigabitEthernet16
+        mac_address: null
+        slot: 15
+        type: physical
+      - id: i17
+        label: GigabitEthernet17
+        mac_address: null
+        slot: 16
+        type: physical
+      - id: i18
+        label: GigabitEthernet18
+        mac_address: null
+        slot: 17
+        type: physical
+      - id: i19
+        label: GigabitEthernet19
+        mac_address: null
+        slot: 18
+        type: physical
+      - id: i20
+        label: GigabitEthernet20
+        mac_address: null
+        slot: 19
+        type: physical
+      - id: i21
+        label: GigabitEthernet21
+        mac_address: null
+        slot: 20
+        type: physical
+      - id: i22
+        label: GigabitEthernet22
+        mac_address: null
+        slot: 21
+        type: physical
+      - id: i23
+        label: GigabitEthernet23
+        mac_address: null
+        slot: 22
+        type: physical
+      - id: i24
+        label: GigabitEthernet24
+        mac_address: null
+        slot: 23
+        type: physical
+      - id: i25
+        label: GigabitEthernet25
+        mac_address: null
+        slot: 24
+        type: physical
+      - id: i26
+        label: GigabitEthernet26
+        mac_address: null
+        slot: 25
+        type: physical
+  - boot_disk_size: null
+    configuration: []
+    cpu_limit: null
+    cpus: null
+    data_volume: null
+    hide_links: false
+    id: n8
+    image_definition: null
+    label: eBGP Router
+    node_definition: cat8000v
+    parameters: {}
+    ram: null
+    tags: []
+    x: 480
+    y: 320
+    interfaces:
+      - id: i0
+        label: Loopback0
+        mac_address: null
+        type: loopback
+      - id: i1
+        label: GigabitEthernet1
+        mac_address: null
+        slot: 0
+        type: physical
+      - id: i2
+        label: GigabitEthernet2
+        mac_address: null
+        slot: 1
+        type: physical
+      - id: i3
+        label: GigabitEthernet3
+        mac_address: null
+        slot: 2
+        type: physical
+      - id: i4
+        label: GigabitEthernet4
+        mac_address: null
+        slot: 3
+        type: physical
+links:
+  - id: l0
+    n1: n6
+    n2: n0
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: Hub-1-GigabitEthernet2<->Spoke-1-GigabitEthernet2
+  - id: l1
+    n1: n6
+    n2: n1
+    i1: i4
+    i2: i4
+    conditioning: {}
+    label: Hub-1-GigabitEthernet4<->Spoke-2-GigabitEthernet4
+  - id: l2
+    n1: n6
+    n2: n2
+    i1: i6
+    i2: i6
+    conditioning: {}
+    label: Hub-1-GigabitEthernet6<->Spoke-3-GigabitEthernet6
+  - id: l3
+    n1: n6
+    n2: n3
+    i1: i8
+    i2: i8
+    conditioning: {}
+    label: Hub-1-GigabitEthernet8<->Spoke-4-GigabitEthernet8
+  - id: l4
+    n1: n6
+    n2: n4
+    i1: i10
+    i2: i10
+    conditioning: {}
+    label: Hub-1-GigabitEthernet10<->Spoke-5-GigabitEthernet10
+  - id: l5
+    n1: n6
+    n2: n5
+    i1: i12
+    i2: i12
+    conditioning: {}
+    label: Hub-1-GigabitEthernet12<->Spoke-6-GigabitEthernet12
+  - id: l6
+    n1: n7
+    n2: n0
+    i1: i3
+    i2: i3
+    conditioning: {}
+    label: Hub-2-GigabitEthernet3<->Spoke-1-GigabitEthernet3
+  - id: l7
+    n1: n7
+    n2: n1
+    i1: i5
+    i2: i5
+    conditioning: {}
+    label: Hub-2-GigabitEthernet5<->Spoke-2-GigabitEthernet5
+  - id: l8
+    n1: n7
+    n2: n2
+    i1: i7
+    i2: i7
+    conditioning: {}
+    label: Hub-2-GigabitEthernet7<->Spoke-3-GigabitEthernet7
+  - id: l9
+    n1: n7
+    n2: n3
+    i1: i9
+    i2: i9
+    conditioning: {}
+    label: Hub-2-GigabitEthernet9<->Spoke-4-GigabitEthernet9
+  - id: l10
+    n1: n7
+    n2: n4
+    i1: i11
+    i2: i11
+    conditioning: {}
+    label: Hub-2-GigabitEthernet11<->Spoke-5-GigabitEthernet11
+  - id: l11
+    n1: n7
+    n2: n5
+    i1: i13
+    i2: i13
+    conditioning: {}
+    label: Hub-2-GigabitEthernet13<->Spoke-6-GigabitEthernet13
+  - id: l12
+    n1: n6
+    n2: n7
+    i1: i25
+    i2: i25
+    conditioning: {}
+    label: Hub-1-GigabitEthernet25<->Hub-2-GigabitEthernet25
+  - id: l13
+    n1: n6
+    n2: n7
+    i1: i26
+    i2: i26
+    conditioning: {}
+    label: Hub-1-GigabitEthernet26<->Hub-2-GigabitEthernet26
+  - id: l14
+    n1: n8
+    n2: n4
+    i1: i1
+    i2: i1
+    conditioning: {}
+    label: cat8000v-0-GigabitEthernet1<->Spoke-5-GigabitEthernet1
+  - id: l15
+    n1: n8
+    n2: n5
+    i1: i2
+    i2: i2
+    conditioning: {}
+    label: cat8000v-0-GigabitEthernet2<->Spoke-6-GigabitEthernet2
+lab:
+  description: ''
+  notes: ''
+  title: OSPF WAN Underlay Lab
+  version: 0.3.0
